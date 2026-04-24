@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────
+#  BTC Forecasting Portal — Python Dependencies
+# ─────────────────────────────────────────────
+
+# Core UI & Visualisation
+streamlit>=1.35.0
+plotly>=5.22.0
+
+# Data Handling
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.11.0           # Required for XGBoost confidence intervals
+numexpr>=2.10.2         # Pandas acceleration
+bottleneck>=1.4.2       # Pandas acceleration
+
+# Forecasting Models
+prophet>=1.1.10
+statsmodels>=0.14.2
+xgboost>=2.0.3
+scikit-learn>=1.4.0
+
+# Optimised CSV parsing (PyArrow engine)
+pyarrow>=16.0.0
+
+# Prophet build dependencies (often needed)
+cmdstanpy>=1.1.0
+holidays>=0.48
+convertdate>=2.4.0
+lunarcalendar>=0.0.9
+ephem>=4.1.5

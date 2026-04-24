@@ -1,0 +1,18 @@
+[server]
+# Increase the max upload size to 1000 MB (1GB) to handle the 600MB Kaggle dataset
+maxUploadSize = 1000
+
+# Enable file watcher to auto-reload on code changes
+runOnSave = true
+
+[theme]
+# Base theme settings to match the Abyssal Tech vibe
+base = "dark"
+primaryColor = "#3b82f6"
+backgroundColor = "#0a0e1a"
+secondaryBackgroundColor = "#111827"
+textColor = "#e2e8f0"
+font = "sans serif"
+
+[logger]
+level = "warning"
